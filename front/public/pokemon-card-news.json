@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-20",
   "sourceName": "ポケモンカードゲーム公式ニュース",
   "sourceUrl": "https://www.pokemon-card.com/info/",
   "items": [
     {
-      "id": "official-2026-11-13-www-pokemon-card-com-ex-m7",
+      "id": "official-2026-11-20-www-pokemon-card-com-info-005767-html",
+      "category": "その他",
+      "date": "2026.11.20",
+      "title": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
+      "summary": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
+      "url": "https://www.pokemon-card.com/info/005767.html"
+    },
+    {
+      "id": "official-2026-11-20-www-pokemon-card-com-ex-m7",
       "category": "商品",
-      "date": "2026.11.13",
-      "title": "拡張パック「ハドウシーカー」の、収録カードをさらに大公開！",
-      "summary": "拡張パック「ハドウシーカー」の、収録カードをさらに大公開！",
+      "date": "2026.11.20",
+      "title": "拡張パック「ハドウシーカー」のカードリスト公開！",
+      "summary": "拡張パック「ハドウシーカー」のカードリスト公開！",
       "url": "https://www.pokemon-card.com/ex/m7/"
     },
     {
-      "id": "official-2026-11-13-www-pokemon-card-com-info-005751-html",
-      "category": "イベント",
-      "date": "2026.11.13",
-      "title": "「チャンピオンズリーグ2027 千葉」のライブ配信が決定！",
-      "summary": "「チャンピオンズリーグ2027 千葉」のライブ配信が決定！",
-      "url": "https://www.pokemon-card.com/info/005751.html"
+      "id": "official-2026-11-20-www-pokemon-card-com-info-005764-html",
+      "category": "商品",
+      "date": "2026.11.20",
+      "title": "ピカチュウのカードイラストがフィギュアになって登場！",
+      "summary": "ピカチュウのカードイラストがフィギュアになって登場！",
+      "url": "https://www.pokemon-card.com/info/005764.html"
     },
     {
-      "id": "official-2026-11-13-www-pokemon-team-masters-com-pages-news-news-detail-news-detail-id-8",
-      "category": "イベント",
-      "date": "2026.11.13",
-      "title": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
-      "summary": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
-      "url": "https://www.pokemon-team-masters.com/pages/news/news-detail/news-detail?id=8"
+      "id": "official-2026-11-20-www-pokemon-card-com-event-topplayers",
+      "category": "コラム",
+      "date": "2026.11.20",
+      "title": "プレイヤー名鑑が更新されました",
+      "summary": "プレイヤー名鑑が更新されました",
+      "url": "https://www.pokemon-card.com/event/topplayers/"
     },
     {
-      "id": "official-2026-11-13-www-pokemon-card-com-info-005452-html",
+      "id": "official-2026-11-20-shibuyatsutaya-tsite-jp-article-2790-html",
       "category": "イベント",
-      "date": "2026.11.13",
-      "title": "「ポケモンカードゲーム学園祭2026」の開催情報を更新！",
-      "summary": "「ポケモンカードゲーム学園祭2026」の開催情報を更新！",
-      "url": "https://www.pokemon-card.com/info/005452.html"
-    },
-    {
-      "id": "official-2026-11-12-www-pokemon-card-com-info-005604-html",
-      "category": "イベント",
-      "date": "2026.11.12",
-      "title": "スペシャルデッキセットMEGAでデッキそのままバトルに参加しよう！",
-      "summary": "スペシャルデッキセットMEGAでデッキそのままバトルに参加しよう！",
-      "url": "https://www.pokemon-card.com/info/005604.html"
+      "date": "2026.11.20",
+      "title": "POKÉMON CARD LOUNGEで「チャンピオンズリーグ2027 千葉」を観戦しよう！",
+      "summary": "POKÉMON CARD LOUNGEで「チャンピオンズリーグ2027 千葉」を観戦しよう！",
+      "url": "https://shibuyatsutaya.tsite.jp/article/2790.html"
     }
   ]
 }
