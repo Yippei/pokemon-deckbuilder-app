@@ -1,8 +1,32 @@
 {
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-27",
   "sourceName": "ポケモンカードゲーム公式ニュース",
   "sourceUrl": "https://www.pokemon-card.com/info/",
   "items": [
+    {
+      "id": "official-2026-11-27-www-pokemon-card-com-info-005783-html",
+      "category": "コラム",
+      "date": "2026.11.27",
+      "title": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
+      "summary": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
+      "url": "https://www.pokemon-card.com/info/005783.html"
+    },
+    {
+      "id": "official-2026-11-27-www-pokemon-card-com-info-005786-html",
+      "category": "イベント",
+      "date": "2026.11.27",
+      "title": "「チャンピオンズリーグ2027 千葉」優勝者インタビュー",
+      "summary": "「チャンピオンズリーグ2027 千葉」優勝者インタビュー",
+      "url": "https://www.pokemon-card.com/info/005786.html"
+    },
+    {
+      "id": "official-2026-11-27-www-pokemon-card-com-info-005740-html",
+      "category": "イベント",
+      "date": "2026.11.27",
+      "title": "追加応募とその他コーナーを追加！",
+      "summary": "追加応募とその他コーナーを追加！",
+      "url": "https://www.pokemon-card.com/info/005740.html"
+    },
     {
       "id": "official-2026-11-20-www-pokemon-card-com-info-005767-html",
       "category": "その他",
@@ -18,30 +42,6 @@
       "title": "拡張パック「ハドウシーカー」のカードリスト公開！",
       "summary": "拡張パック「ハドウシーカー」のカードリスト公開！",
       "url": "https://www.pokemon-card.com/ex/m7/"
-    },
-    {
-      "id": "official-2026-11-20-www-pokemon-card-com-info-005764-html",
-      "category": "商品",
-      "date": "2026.11.20",
-      "title": "ピカチュウのカードイラストがフィギュアになって登場！",
-      "summary": "ピカチュウのカードイラストがフィギュアになって登場！",
-      "url": "https://www.pokemon-card.com/info/005764.html"
-    },
-    {
-      "id": "official-2026-11-20-www-pokemon-card-com-event-topplayers",
-      "category": "コラム",
-      "date": "2026.11.20",
-      "title": "プレイヤー名鑑が更新されました",
-      "summary": "プレイヤー名鑑が更新されました",
-      "url": "https://www.pokemon-card.com/event/topplayers/"
-    },
-    {
-      "id": "official-2026-11-20-shibuyatsutaya-tsite-jp-article-2790-html",
-      "category": "イベント",
-      "date": "2026.11.20",
-      "title": "POKÉMON CARD LOUNGEで「チャンピオンズリーグ2027 千葉」を観戦しよう！",
-      "summary": "POKÉMON CARD LOUNGEで「チャンピオンズリーグ2027 千葉」を観戦しよう！",
-      "url": "https://shibuyatsutaya.tsite.jp/article/2790.html"
     }
   ]
 }
