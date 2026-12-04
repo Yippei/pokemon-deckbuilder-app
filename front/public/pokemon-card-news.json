@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "sourceName": "ポケモンカードゲーム公式ニュース",
   "sourceUrl": "https://www.pokemon-card.com/info/",
   "items": [
+    {
+      "id": "official-2026-12-04-www-pokemon-team-masters-com-pages-news-news-detail-news-detail-id-12",
+      "category": "イベント",
+      "date": "2026.12.4",
+      "title": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
+      "summary": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
+      "url": "https://www.pokemon-team-masters.com/pages/news/news-detail/news-detail?id=12"
+    },
     {
       "id": "official-2026-11-27-www-pokemon-card-com-info-005783-html",
       "category": "コラム",
@@ -34,14 +42,6 @@
       "title": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
       "summary": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
       "url": "https://www.pokemon-card.com/info/005767.html"
-    },
-    {
-      "id": "official-2026-11-20-www-pokemon-card-com-ex-m7",
-      "category": "商品",
-      "date": "2026.11.20",
-      "title": "拡張パック「ハドウシーカー」のカードリスト公開！",
-      "summary": "拡張パック「ハドウシーカー」のカードリスト公開！",
-      "url": "https://www.pokemon-card.com/ex/m7/"
     }
   ]
 }
