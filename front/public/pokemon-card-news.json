@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-08",
   "sourceName": "ポケモンカードゲーム公式ニュース",
   "sourceUrl": "https://www.pokemon-card.com/info/",
   "items": [
+    {
+      "id": "official-2026-12-08-youtu-be-lcv2zldizg",
+      "category": "その他",
+      "date": "2026.12.8",
+      "title": "映画「ポケモン：ワイルドカード」2027年夏公開！",
+      "summary": "映画「ポケモン：ワイルドカード」2027年夏公開！",
+      "url": "https://youtu.be/-lCv2ZLDIzg "
+    },
     {
       "id": "official-2026-12-04-www-pokemon-team-masters-com-pages-news-news-detail-news-detail-id-12",
       "category": "イベント",
@@ -34,14 +42,6 @@
       "title": "追加応募とその他コーナーを追加！",
       "summary": "追加応募とその他コーナーを追加！",
       "url": "https://www.pokemon-card.com/info/005740.html"
-    },
-    {
-      "id": "official-2026-11-20-www-pokemon-card-com-info-005767-html",
-      "category": "その他",
-      "date": "2026.11.20",
-      "title": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
-      "summary": "【重要】フィッシング（詐欺）に対する注意喚起と対策について",
-      "url": "https://www.pokemon-card.com/info/005767.html"
     }
   ]
 }
