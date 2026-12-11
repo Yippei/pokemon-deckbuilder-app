@@ -1,8 +1,32 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "sourceName": "ポケモンカードゲーム公式ニュース",
   "sourceUrl": "https://www.pokemon-card.com/info/",
   "items": [
+    {
+      "id": "official-2026-12-11-www-pokemon-card-com-info-005816-html",
+      "category": "イベント",
+      "date": "2026.12.11",
+      "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！",
+      "summary": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！",
+      "url": "https://www.pokemon-card.com/info/005816.html"
+    },
+    {
+      "id": "official-2026-12-11-www-pokemon-card-com-info-005740-html",
+      "category": "イベント",
+      "date": "2026.12.11",
+      "title": "無料シャトルバスとサイトイベントについて",
+      "summary": "無料シャトルバスとサイトイベントについて",
+      "url": "https://www.pokemon-card.com/info/005740.html"
+    },
+    {
+      "id": "official-2026-12-11-www-pokemon-card-com-info-005559-html",
+      "category": "イベント",
+      "date": "2026.12.11",
+      "title": "「ここからデビュー！はじめてポケカ体験会」開催！",
+      "summary": "「ここからデビュー！はじめてポケカ体験会」開催！",
+      "url": "https://www.pokemon-card.com/info/005559.html"
+    },
     {
       "id": "official-2026-12-08-youtu-be-lcv2zldizg",
       "category": "その他",
@@ -18,30 +42,6 @@
       "title": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
       "summary": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
       "url": "https://www.pokemon-team-masters.com/pages/news/news-detail/news-detail?id=12"
-    },
-    {
-      "id": "official-2026-11-27-www-pokemon-card-com-info-005783-html",
-      "category": "コラム",
-      "date": "2026.11.27",
-      "title": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
-      "summary": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
-      "url": "https://www.pokemon-card.com/info/005783.html"
-    },
-    {
-      "id": "official-2026-11-27-www-pokemon-card-com-info-005786-html",
-      "category": "イベント",
-      "date": "2026.11.27",
-      "title": "「チャンピオンズリーグ2027 千葉」優勝者インタビュー",
-      "summary": "「チャンピオンズリーグ2027 千葉」優勝者インタビュー",
-      "url": "https://www.pokemon-card.com/info/005786.html"
-    },
-    {
-      "id": "official-2026-11-27-www-pokemon-card-com-info-005740-html",
-      "category": "イベント",
-      "date": "2026.11.27",
-      "title": "追加応募とその他コーナーを追加！",
-      "summary": "追加応募とその他コーナーを追加！",
-      "url": "https://www.pokemon-card.com/info/005740.html"
     }
   ]
 }
